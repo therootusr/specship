@@ -1,0 +1,8 @@
+# Never commit spec files or per-instance local config (any spec family, e.g. openapi/).
+*/examples/*/specs/*
+!*/examples/*/specs/.gitkeep
+*/examples/*/instance.env
+
+# Local image exports.
+*.tar
+*.tar.gz
